@@ -314,6 +314,9 @@ Use a tested tool such as SeqKit for robust statistics on large or multiline FAS
 
 A FASTQ record normally uses four lines: an identifier, a sequence, `+`, and a quality string.
 
+For a hands-on walkthrough using the DRR031244 paired FASTQ files and Linux
+commands, see [the terminal analysis guide](data-analysis/README.md).
+
 ```bash
 gzip -dc reads.fastq.gz | head -n 8
 gzip -dc reads.fastq.gz | awk 'END {print NR / 4}'
